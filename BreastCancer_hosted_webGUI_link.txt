@@ -1,0 +1,6 @@
+Name: Odutola Praise
+Matric Number: 22CG031901
+Machine Learning Algorithm Used: Logistic Regression
+Model persistence method used: Joblib
+Live URL: 
+GitHub repository link:
